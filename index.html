@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinenest Support</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="band">
+  <div class="hero">
+    <svg viewBox="0 0 1024 1024" role="img" aria-label="Cinenest icon: a play button sitting in a nest">
+      <defs>
+        <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A2210"/><stop offset="1" stop-color="#1A0D06"/></linearGradient>
+        <radialGradient id="glow" cx=".5" cy=".56" r=".48"><stop offset="0" stop-color="#FF9F0A" stop-opacity=".22"/><stop offset="1" stop-color="#FF9F0A" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="1024" height="1024" rx="228" fill="url(#bg)"/>
+      <rect width="1024" height="1024" rx="228" fill="url(#glow)"/>
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M196 596Q512 470 828 596" stroke="#D97706" stroke-width="40"/>
+        <path d="M404 296L404 640L702 468Z" fill="#FFF6EC" stroke="#FFF6EC" stroke-width="60"/>
+        <path d="M150 556Q512 860 874 556" stroke="#FF9F0A" stroke-width="76"/>
+        <path d="M236 660Q512 866 788 660" stroke="#FFB547" stroke-width="52"/>
+        <path d="M252 586L336 712M772 586L688 712M412 776L620 760M112 520L206 606M912 520L818 606" stroke="#D97706" stroke-width="26"/>
+      </g>
+    </svg>
+    <div>
+      <h1>Cinenest</h1>
+      <p class="lead">Plays the films, shows and music on your own NAS, Mac or Windows PC, on iPhone, iPad and Apple TV. Nothing is uploaded and nothing is collected.</p>
+      <ul class="facts"><li>iPhone</li><li>iPad</li><li>Apple TV</li><li>SMB 2 and 3</li><li>No accounts</li></ul>
+    </div>
+  </div>
+</header>
+
+<nav class="scroll" aria-label="On this page"><a href="#help">Help</a><a href="#contact">Contact</a><a href="privacy.html">Privacy policy</a></nav>
+
+<main>
+<section class="band" id="help">
+  <div class="wrap">
+    <h2>Help</h2>
+    <p class="sub">Answers to the questions people ask most.</p>
+
+    <details open><summary>My server doesn't appear under “On This Network”</summary><div>
+      <p>Only servers that announce file sharing on the network (with Bonjour) appear there: most NAS boxes and Macs do. Anything else can be added by hand: tap <b>+</b> and type the server's name or IP address, with your user name and password for it.</p>
+      <p>If nothing ever appears, check that Cinenest may use the local network: on iPhone and iPad, <b>Settings → Privacy &amp; Security → Local Network → Cinenest</b>.</p>
+    </div></details>
+
+    <details><summary>It can't connect, or says the password is wrong</summary><div>
+      <ul>
+        <li>Use the user name and password of an account on the server, not your Apple Account.</li>
+        <li>The server needs SMB 2 or SMB 3 turned on. The old SMB 1 isn't supported. On a NAS this is usually in the file services settings, as the minimum SMB version.</li>
+        <li>If your server uses a domain or workgroup other than the default, enter it in the server's settings in Cinenest.</li>
+        <li>Your device and the server must be on the same network, or connected through a VPN.</li>
+      </ul>
+    </div></details>
+
+    <details><summary>Which files will it play?</summary><div>
+      <p>Video: MKV, MP4, M4V, MOV, AVI, WMV, WebM, TS, M2TS, FLV and more, with HEVC, AV1, VP9, H.264, MPEG-2 and VC-1. Audio: AC3, E-AC3, DTS, TrueHD, FLAC, AAC, MP3 and more. Music files play with their album art, in the background and from the Lock Screen.</p>
+    </div></details>
+
+    <details><summary>How do I add subtitles?</summary><div>
+      <p>Subtitles inside the video file are found automatically. For a separate subtitle file, give it the video's name and put it in the same folder: <code>Movie.srt</code>, <code>Movie.en.srt</code> or <code>Movie.eng.forced.ass</code> next to <code>Movie.mkv</code>. Pick tracks with the speech-bubble button while playing.</p>
+    </div></details>
+
+    <details><summary>Where is Continue Watching?</summary><div>
+      <p>At the top of the Servers screen, once you've stopped a video part-way through. Touch and hold a video there (or press and hold on the Apple TV remote) to play it from the beginning or remove it.</p>
+    </div></details>
+
+    <details><summary>I forgot my PIN</summary><div>
+      <p>If you turned on Face ID, use it to unlock and set a new PIN in <b>Settings → Security</b>.</p>
+      <p>Otherwise, delete Cinenest and install it again. That removes the PIN, and also the servers and passwords saved on that device; nothing on your server changes. If iCloud sync was on, turn it on again with your sync passphrase and your servers come back.</p>
+    </div></details>
+
+    <details><summary>I forgot my iCloud sync passphrase</summary><div>
+      <p>It can't be recovered: it never leaves your devices. On any device that's still syncing, choose <b>Settings → iCloud Sync → Change Passphrase</b>.</p>
+      <p>If none is, turn sync on and choose <b>Forgot It? Start Over</b>. iCloud's copy is replaced with that device's servers and favourites under a new passphrase; your other devices keep theirs and ask for the new one.</p>
+    </div></details>
+
+    <details><summary>Does Cinenest copy or upload my videos?</summary><div>
+      <p>No. It reads them straight from your server while they play. Thumbnails are made on your device and kept only there.</p>
+    </div></details>
+  </div>
+</section>
+
+<section class="band" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="sub">Something not working, or an idea? Include your device and the kind of server you use.</p>
+    <div class="contact">
+      <p>Found a problem or have an idea? <a href="https://github.com/thepuzzlepups/cinenest/issues/new">Tell us here</a> (a free GitHub account is needed). We read every one.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer><a href="privacy.html">Privacy policy</a> · Cinenest plays media with VLCKit (VideoLAN) and AMSMB2/libsmb2, used under the GNU LGPL 2.1.</footer>
+</body>
+</html>
